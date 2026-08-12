@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grams: Protein, tracked simply</title>
+<meta name="description" content="A protein tracker that logs in two seconds and keeps everything on your phone. No account, no network, no analytics.">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #fafafc; --fg: #1e1e28; --muted: #6b6b78;
+    --card: #fff; --border: #e4e4ec; --brand: #4b41d6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #121217; --fg: #f2f2f5; --muted: #9a9aa8;
+            --card: #1c1c24; --border: #2a2a35; --brand: #8f86f2; }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--fg);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem; }
+  header { padding: 5rem 0 3.5rem; text-align: center; }
+  .mark {
+    width: 84px; height: 84px; border-radius: 20px; margin: 0 auto 1.5rem;
+    background: linear-gradient(150deg, #6f66e8, #3f34c4);
+    display: flex; align-items: center; justify-content: center;
+    color: #fff; font-size: 46px; font-weight: 700; line-height: 1;
+  }
+  h1 { font-size: 2.4rem; line-height: 1.1; margin: 0 0 .75rem; letter-spacing: -.02em; }
+  .tagline { font-size: 1.2rem; color: var(--muted); margin: 0 auto; max-width: 30rem; }
+  .cta {
+    display: inline-block; margin-top: 2rem; padding: .85rem 1.75rem;
+    background: var(--brand); color: #fff; text-decoration: none;
+    border-radius: 100px; font-weight: 600;
+  }
+  h2 { font-size: 1.05rem; margin: 2.5rem 0 .4rem; }
+  p { margin: .4rem 0 0; }
+  .grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.25rem; }
+  .card h3 { margin: 0 0 .35rem; font-size: 1rem; }
+  .card p { color: var(--muted); font-size: .95rem; margin: 0; }
+  footer {
+    margin-top: 4rem; padding: 2rem 0 4rem; border-top: 1px solid var(--border);
+    color: var(--muted); font-size: .9rem; text-align: center;
+  }
+  footer a { color: var(--brand); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="mark">g</div>
+    <h1>Protein, tracked simply</h1>
+    <p class="tagline">Log what you ate in about two seconds, then get on with your day.
+       No account, no network, nothing that leaves your phone.</p>
+    <a class="cta" href="#">Download on the App Store</a>
+  </header>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Logging is a tap</h3>
+      <p>Your regular foods sit on the Log tab as one-tap buttons. Tap one and it's recorded.</p>
+    </div>
+    <div class="card">
+      <h3>Three eggs, not 3x</h3>
+      <p>Every food knows its own unit, so you log 3 eggs or 150 g of chicken instead of a multiplier.</p>
+    </div>
+    <div class="card">
+      <h3>No meals to fill in</h3>
+      <p>You ate a thing, it had protein in it. Meal tags exist if you want them and vanish if you don't.</p>
+    </div>
+    <div class="card">
+      <h3>Log without opening it</h3>
+      <p>A home screen widget and a Control Center control both write straight through.</p>
+    </div>
+    <div class="card">
+      <h3>Skip days that don't count</h3>
+      <p>Mark a day skipped and it leaves every average entirely. Not a zero. Not counted at all.</p>
+    </div>
+    <div class="card">
+      <h3>Apple Health, both ways</h3>
+      <p>Save what you log to Health, and import protein from the tracker you used before.</p>
+    </div>
+  </div>
+
+  <h2>Where your data lives</h2>
+  <p>On your phone, in one file, and nowhere else. Grams has no account system and contains
+     no networking code, so there is no mechanism by which your food log could reach anyone.
+     That also means a lost phone loses your history, so there is a one-tap export that
+     writes a plain JSON file you can keep wherever you like.</p>
+
+  <footer>
+    <a href="./privacy-policy.html">Privacy</a> &nbsp;·&nbsp;
+    <a href="./support.html">Support</a><br><br>
+    Made by Niklas Bretschneider
+  </footer>
+
+</div>
+</body>
+</html>
